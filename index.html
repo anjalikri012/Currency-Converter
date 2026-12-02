@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Currency Converter</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <h2><i class="fa-solid fa-money-bill-transfer"></i> Currency Converter</h2>
+            <p>Convert currencies with live exchange rates</p>
+        </div>
+
+
+        <div class="converter">
+
+            <!-- Amount Section -->
+            <div class="field">
+
+                <label>Amount</label>
+
+                <div class="input-box">
+
+                    <input type="number" id="amount" value="1" min="0.01" step="any">
+
+                    <div class="currency-box">
+                        <img src="https://flagsapi.com/US/flat/64.png">
+                        <select id="from-currency"></select>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Swap Button -->
+            <div class="swap-section">
+
+                <button type="button" id="swap">
+                    <i class="fa-solid fa-arrow-right-arrow-left"></i>
+                </button>
+
+            </div>
+
+
+            <!-- Converted Amount -->
+            <div class="field">
+
+                <label>Converted Amount</label>
+
+                <div class="input-box">
+
+                    <input type="text" id="converted-amount" value="0.00" readonly>
+
+                    <div class="currency-box">
+                        <img src="https://flagsapi.com/IN/flat/64.png">
+                        <select id="to-currency"></select>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Result Box -->
+            <div class="result-box">
+
+                <p>Conversion Result</p>
+
+                <h2 id="result">0.00 INR</h2>
+
+                <small id="rate-info">1 USD = Loading...</small>
+
+            </div>
+
+
+            <!-- Buttons -->
+            <div class="buttons">
+
+                <button type="button" id="convert-btn" class="convert-btn">
+                    <i class="fa-solid fa-calculator"></i>
+                    Convert
+                </button>
+
+                <button type="button" id="reset-btn" class="reset-btn">
+                    <i class="fa-solid fa-rotate-right"></i>
+                    Reset
+                </button>
+
+            </div>
+
+            <p class="footer-text">Currency Converter | Live Exchange Rates</p>
+
+        </div>
+
+    </div>
+
+
+    <script src="code.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>
